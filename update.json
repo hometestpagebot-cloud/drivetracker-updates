@@ -1,8 +1,16 @@
 {
-  "latestVersion": "0.0.2",
+  "latestVersion": "0.0.3",
   "minVersion": "0.0.1",
-  "apkUrl": "https://github.com/hometestpagebot-cloud/drivetracker-updates/releases/download/v0.0.2/DriveTracker-arm64-v8a-debug.apk",
+  "apkUrl": "https://github.com/hometestpagebot-cloud/drivetracker-updates/releases/download/v0.0.3/DriveTracker-arm64-v8a-debug.apk",
   "updates": [
+    {
+      "version": "0.0.3",
+      "changes": [
+        "Das Banner „Beispielroute (Demo)“ oben in der Kartenansicht wurde entfernt, damit die Karte nicht mehr verzerrt wird",
+        "Kein Banner und kein dauerhaftes Overlay mehr über der Karte für die Beispielroute",
+        "Die Beispielroute lässt sich weiterhin in der Fahrtenliste und im Fahrtdetail über „Beispielroute löschen“ vollständig und dauerhaft entfernen"
+      ]
+    },
     {
       "version": "0.0.2",
       "changes": [
