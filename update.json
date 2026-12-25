@@ -1,8 +1,20 @@
 {
-  "latestVersion": "0.0.1",
+  "latestVersion": "0.0.2",
   "minVersion": "0.0.1",
-  "apkUrl": "https://github.com/hometestpagebot-cloud/drivetracker-updates/releases/download/v0.0.1/DriveTracker-arm64-v8a-debug.apk",
+  "apkUrl": "https://github.com/hometestpagebot-cloud/drivetracker-updates/releases/download/v0.0.2/DriveTracker-arm64-v8a-debug.apk",
   "updates": [
+    {
+      "version": "0.0.2",
+      "changes": [
+        "Beispielroute (Demo) beim ersten Start bzw. solange noch nie eine echte Fahrt aufgezeichnet wurde",
+        "Vorgegebene Berliner Stadtfahrt mit langsamen, mittleren und schnellen Abschnitten in derselben Geschwindigkeits-Farbcodierung (grün ≤ 40 km/h, gelb 40–80 km/h, rot > 80 km/h)",
+        "Beispielroute in OpenFreeMap und Offline-Ansicht inkl. Finger-Scrubbing und Tempolimit-Overlay",
+        "Kennzeichnung „Beispiel · Demo-Route“ in der Fahrtenliste und „Beispielroute (Demo)“ auf der Karte",
+        "Deutlicher Button „Beispielroute löschen“ in Fahrtenliste, Fahrtdetail und Kartenansicht",
+        "Löschen entfernt die Demo-Fahrt und alle zugehörigen Punkte vollständig; danach erscheint die Beispielroute nirgends mehr und wird nicht erneut angelegt",
+        "Demo-Route wird aus Dashboard-Statistik, Fahrscore-Durchschnitt und lokaler Liga ausgeschlossen"
+      ]
+    },
     {
       "version": "0.0.1",
       "changes": [
