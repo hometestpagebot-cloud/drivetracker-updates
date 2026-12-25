@@ -1,8 +1,18 @@
 {
-  "latestVersion": "0.0.3",
+  "latestVersion": "0.0.4",
   "minVersion": "0.0.1",
-  "apkUrl": "https://github.com/hometestpagebot-cloud/drivetracker-updates/releases/download/v0.0.3/DriveTracker-arm64-v8a-debug.apk",
+  "apkUrl": "https://github.com/hometestpagebot-cloud/drivetracker-updates/releases/download/v0.0.4/DriveTracker-arm64-v8a-debug.apk",
   "updates": [
+    {
+      "version": "0.0.4",
+      "changes": [
+        "Die Beispielroute (Demo) bleibt erhalten und erscheint beim Erststart, solange noch keine echte Fahrt existiert",
+        "In der Kartenansicht entfallen die zusätzlichen oberen Bedienelemente „Zentrieren“ und „Route abtasten“, damit die Karte mehr Platz hat",
+        "Wenn nur die Beispielroute auswählbar ist, wird die einzelne „Beispiel“-Chip-Zeile ausgeblendet",
+        "Finger-Scrubbing direkt auf der Route, Geschwindigkeitsfarben und der Wechsel zwischen OpenFreeMap und Offline-Ansicht bleiben erhalten",
+        "„Beispielroute löschen“ bleibt in der Fahrtenliste und im Fahrtdetail"
+      ]
+    },
     {
       "version": "0.0.3",
       "changes": [
