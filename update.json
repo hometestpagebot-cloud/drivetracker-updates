@@ -1,42 +1,20 @@
 {
-  "latestVersion": "0.6.0",
-  "minVersion": "0.3.0",
-  "apkUrl": "https://github.com/hometestpagebot-cloud/drivetracker-updates/releases/download/v0.6.0/DriveTracker-arm64-v8a-debug.apk",
+  "latestVersion": "0.0.1",
+  "minVersion": "0.0.1",
+  "apkUrl": "https://github.com/hometestpagebot-cloud/drivetracker-updates/releases/download/v0.0.1/DriveTracker-arm64-v8a-debug.apk",
   "updates": [
     {
-      "version": "0.6.0",
+      "version": "0.0.1",
       "changes": [
-        "Neu: In-App-Update – die App prüft beim Start eine Update-Datei und zeigt alle ausstehenden Updates mit Versionsnummer und Änderungen",
-        "Update-APK wird heruntergeladen (mit Fortschrittsanzeige) und über den Android-Installer per FileProvider installiert",
-        "Nach der Installation erscheint die Benachrichtigung „DriveTracker aktualisiert — Tippen zum Öffnen“",
-        "Einstellungen: neue Karte „App-Updates“ mit installierter Version, Update-Quelle und „Jetzt nach Updates suchen“",
-        "Fehler wie fehlende Internetverbindung, ungültige Update-Daten oder Download-Fehler werden abgefangen, die App läuft normal weiter"
-      ]
-    },
-    {
-      "version": "0.5.0",
-      "changes": [
-        "Nachvollziehbarer Fahrscore (experimentell): Basis 85 + Pluspunkte − Minuspunkte, begrenzt auf 0–100",
-        "Fahrtdetail zeigt die Rechenzeile, jedes Plus-/Minuspunkt-Ereignis und die Erklärung „Wie wird der Fahrscore berechnet?“",
-        "Neuer Tab „Liga“ mit lokaler Liga-Stufe (Bronze bis Diamant) und lokaler Bestenliste",
-        "Online-Liga für spätere Vergleiche vorbereitet (derzeit offline)",
-        "Datenbank-Update (Room-Migration 1 → 2): bestehende Fahrten bleiben erhalten"
-      ]
-    },
-    {
-      "version": "0.4.0",
-      "changes": [
-        "Streckenkarte mit MapLibre und OpenFreeMap im Karten-Tab und in der Fahrtdetail-Ansicht",
-        "Offline-Kartenansicht als Fallback",
-        "Auto-Pause-Stillstandsdauer einstellbar von 15 bis 300 Sekunden (Standard 60 s)"
-      ]
-    },
-    {
-      "version": "0.3.0",
-      "changes": [
-        "Erste MVP-Version: manuelle GPS-Aufzeichnung mit Foreground Service",
-        "Lokale Speicherung der Fahrten in der Room-Datenbank",
-        "Onboarding mit Datenschutzhinweis und Berechtigungen, Fahrtenliste und Fahrtdetail"
+        "Pre-Alpha 0.0.1: Versionsrücksetzung auf 0.0.1 (Build 1) als konsolidierter Ausgangsstand",
+        "GPS-Tracking-MVP mit Foreground Service (Typ location), Room-Datenbank (v2-Migration), Onboarding und Fahrtenbuch",
+        "Konfigurierbare Auto-Pause bei Stillstand: 15–300 Sekunden (Standard 60 s, Schieberegler und Schnellwahl-Chips)",
+        "MapLibre + OpenFreeMap mit 1:1-Geschwindigkeits-Farbcodierung aus der Offline-Ansicht (≤ 40 km/h #22C55E, 40–80 km/h #F59E0B, > 80 km/h #EF4444)",
+        "Direktes Finger-Scrubbing entlang der Route in OpenFreeMap und Offline-Ansicht (ohne horizontalen Slider) mit hervorgehobenem Marker und Geschwindigkeits-Overlay",
+        "Overpass-API-Tempolimit-Overlay (maxspeed) als deutsche Rundschilder in beiden Kartenansichten inkl. 0,02°-Kachel-Cache (Speicher + Disk, offline-fähig)",
+        "Dezente Live-Tempokontrolle bei aktiver Aufzeichnung: farbiger Bildschirmrand und rundes Tempolimit-Abzeichen ab > limit + 5 km/h (ohne Audio, ohne Popups, keine Bedienung nötig)",
+        "Transparenter experimenteller Fahrscore (Basis 85 + Pluspunkte − Minuspunkte, 0–100) mit Regel-Erklärung und lokalem Liga-Tab (Online-Liga vorbereitet)",
+        "In-App-Update-Mechanismus über GitHub Releases mit Changelog-Dialog, Download-Fortschritt und FileProvider-Installation"
       ]
     }
   ]
