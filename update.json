@@ -1,0 +1,43 @@
+{
+  "latestVersion": "0.6.0",
+  "minVersion": "0.3.0",
+  "apkUrl": "https://github.com/hometestpagebot-cloud/drivetracker-updates/releases/download/v0.6.0/DriveTracker-arm64-v8a-debug.apk",
+  "updates": [
+    {
+      "version": "0.6.0",
+      "changes": [
+        "Neu: In-App-Update – die App prüft beim Start eine Update-Datei und zeigt alle ausstehenden Updates mit Versionsnummer und Änderungen",
+        "Update-APK wird heruntergeladen (mit Fortschrittsanzeige) und über den Android-Installer per FileProvider installiert",
+        "Nach der Installation erscheint die Benachrichtigung „DriveTracker aktualisiert — Tippen zum Öffnen“",
+        "Einstellungen: neue Karte „App-Updates“ mit installierter Version, Update-Quelle und „Jetzt nach Updates suchen“",
+        "Fehler wie fehlende Internetverbindung, ungültige Update-Daten oder Download-Fehler werden abgefangen, die App läuft normal weiter"
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "changes": [
+        "Nachvollziehbarer Fahrscore (experimentell): Basis 85 + Pluspunkte − Minuspunkte, begrenzt auf 0–100",
+        "Fahrtdetail zeigt die Rechenzeile, jedes Plus-/Minuspunkt-Ereignis und die Erklärung „Wie wird der Fahrscore berechnet?“",
+        "Neuer Tab „Liga“ mit lokaler Liga-Stufe (Bronze bis Diamant) und lokaler Bestenliste",
+        "Online-Liga für spätere Vergleiche vorbereitet (derzeit offline)",
+        "Datenbank-Update (Room-Migration 1 → 2): bestehende Fahrten bleiben erhalten"
+      ]
+    },
+    {
+      "version": "0.4.0",
+      "changes": [
+        "Streckenkarte mit MapLibre und OpenFreeMap im Karten-Tab und in der Fahrtdetail-Ansicht",
+        "Offline-Kartenansicht als Fallback",
+        "Auto-Pause-Stillstandsdauer einstellbar von 15 bis 300 Sekunden (Standard 60 s)"
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "changes": [
+        "Erste MVP-Version: manuelle GPS-Aufzeichnung mit Foreground Service",
+        "Lokale Speicherung der Fahrten in der Room-Datenbank",
+        "Onboarding mit Datenschutzhinweis und Berechtigungen, Fahrtenliste und Fahrtdetail"
+      ]
+    }
+  ]
+}
