@@ -1,8 +1,18 @@
 {
-  "latestVersion": "0.0.4",
+  "latestVersion": "0.0.5",
   "minVersion": "0.0.1",
-  "apkUrl": "https://github.com/hometestpagebot-cloud/drivetracker-updates/releases/download/v0.0.4/DriveTracker-arm64-v8a-debug.apk",
+  "apkUrl": "https://github.com/hometestpagebot-cloud/drivetracker-updates/releases/download/v0.0.5/DriveTracker-arm64-v8a-debug.apk",
   "updates": [
+    {
+      "version": "0.0.5",
+      "changes": [
+        "Offline-Ansicht: Pinch-to-Zoom mit zwei Fingern (inkl. Verschieben mit zwei Fingern) wieder möglich, Zoom bis 8-fach",
+        "Offline-Ansicht: Doppeltipp zoomt sanft auf den angetippten Punkt, erneuter Doppeltipp setzt auf die Gesamtansicht zurück",
+        "Offline-Ansicht: Bei herangezoomter Karte verschiebt Ziehen abseits der Route den Ausschnitt; die Karte lässt sich nicht aus dem Bild schieben",
+        "Finger-Scrubbing auf der Route, Tempolimit-Schilder, Geschwindigkeitsfarben und Maßstab bleiben bei jedem Zoom und jeder Verschiebung exakt",
+        "Beim Wechsel der angezeigten Route wird der Zoom zurückgesetzt; die aufgeräumte Kartenansicht aus 0.0.4 und die Beispielroute bleiben unverändert"
+      ]
+    },
     {
       "version": "0.0.4",
       "changes": [
