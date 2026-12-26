@@ -1,8 +1,19 @@
 {
-  "latestVersion": "0.0.5",
+  "latestVersion": "0.0.6",
   "minVersion": "0.0.1",
-  "apkUrl": "https://github.com/hometestpagebot-cloud/drivetracker-updates/releases/download/v0.0.5/DriveTracker-arm64-v8a-debug.apk",
+  "apkUrl": "https://github.com/hometestpagebot-cloud/drivetracker-updates/releases/download/v0.0.6/DriveTracker-arm64-v8a-debug.apk",
   "updates": [
+    {
+      "version": "0.0.6",
+      "changes": [
+        "Liga-Seite und Score-Aufschlüsselung: Schwellen in m/s und m/s² zeigen den km/h-Wert in Klammern, z. B. 1,5 m/s (5,4 km/h) und 3,0 m/s² (10,8 km/h pro s)",
+        "Tempolimit-Schilder werden zonenweise entlang der Route gesetzt: pro Zone ein Schild am Anfang, bei langen Zonen (z. B. 30er-Zone ab ca. 380 m) höchstens ein zweites am Ende – keine mehrfach hintereinander stehenden 30er-Schilder",
+        "Kurze Zonen unter ca. 380 m erhalten nur ein Schild am Anfang",
+        "Insgesamt weniger Schilder: größerer Mindestabstand und höchstens 10 Schilder pro Route",
+        "Offline-Kartenansicht: Schilder, die sich bei herausgezoomter Karte überlappen würden, werden ausgeblendet; beim Hineinzoomen erscheinen weitere Details",
+        "Bereits gespeicherte Fahrten zeigen die Score-Aufschlüsselung mit den neuen, lesbaren Einheiten"
+      ]
+    },
     {
       "version": "0.0.5",
       "changes": [
