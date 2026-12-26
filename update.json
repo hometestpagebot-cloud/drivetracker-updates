@@ -1,8 +1,16 @@
 {
-  "latestVersion": "0.0.6",
+  "latestVersion": "0.1.2",
   "minVersion": "0.0.1",
-  "apkUrl": "https://github.com/hometestpagebot-cloud/drivetracker-updates/releases/download/v0.0.6/DriveTracker-arm64-v8a-debug.apk",
+  "apkUrl": "https://botware.app/updates/drivetracker/v0.1.2/DriveTracker-arm64-v8a-debug.apk",
   "updates": [
+    {
+      "version": "0.1.2",
+      "changes": [
+        "In-App-Update prüft neue Versionen über https://botware.app/updates/drivetracker/update.json statt über GitHub",
+        "APK-Downloads kommen von https://botware.app/updates/drivetracker/",
+        "Keine Funktionsänderungen: Kernfunktionen, Oberfläche und Logik bleiben wie in 0.0.6"
+      ]
+    },
     {
       "version": "0.0.6",
       "changes": [
